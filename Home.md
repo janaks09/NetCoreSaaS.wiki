@@ -1,4 +1,4 @@
-## # Asp.Net Core multi-tenant application Sample using #SaaSKit
+## Asp.Net Core multi-tenant application Sample using #SaaSKit
 
 Technology Used:
 * Asp.Net Core
