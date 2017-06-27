@@ -1,1 +1,4 @@
-Welcome to the NetCoreSaaS wiki!
+Currently supported features:
+* Separate database per tenant
+* More coming.. 
+
